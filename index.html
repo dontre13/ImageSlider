@@ -1,0 +1,78 @@
+<!doctype html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="css/css.css">
+        <!--Font Awesome-->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <title>Image Slider Sample</title>
+    </head>   
+    <body>
+        <div class="wrapper">
+            <h1>Places to visit</h1>
+            <div class = "container">
+                <div class="slide">
+                    <div class="item" style="background-image: url(img/Australia.png);">
+                        <div class="content">
+                            <div class="location">Australia</div>
+                            <div class="description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam</div>
+                            <button class ="see-more" data-img="img/Australia.png" data-caption="Australia">See More</button>
+                        </div>
+                    </div>
+                    <div class="item" style="background-image: url(img/Jamaica.png);">
+                        <div class="content">
+                            <div class="location">Jamaica</div>
+                            <div class="description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam</div>
+                            <button class ="see-more" data-img="img/Jamaica.png" data-caption="Jamaica">See More</button>
+                        </div>
+                    </div>
+                    <div class="item flip" style="background-image: url(img/Japan.png);">
+                        <div class="content">
+                            <div class="location">Japan</div>
+                            <div class="description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam</div>
+                            <button class ="see-more" data-img="img/Japan.png" data-caption="Japan">See More</button>
+                        </div>
+                    </div>
+                    <div class="item flip" style="background-image: url(img/LasVegas.png);">
+                        <div class="content">
+                            <div class="location">Las Vegas</div>
+                            <div class="description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam</div>
+                            <button class ="see-more" data-img="img/LasVegas.png" data-caption="Las Vegas">See More</button>
+                        </div>
+                    </div>
+                    <div class="item flip" style="background-image: url(img/Paris.png);">
+                        <div class="content">
+                            <div class="location">Paris</div>
+                            <div class="description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam</div>
+                            <button class ="see-more" data-img="img/Paris.png" data-caption="Paris">See More</button>
+                        </div>
+                    </div>
+                    <div class="item" style="background-image: url(img/SouthAfrica.png);">
+                        <div class="content">
+                            <div class="location">South Africa</div>
+                            <div class="description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam</div>
+                            <button class ="see-more" data-img="img/SouthAfrica.png" data-caption="South Africa">See More</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class ="buttons">
+                    <button class ="prev"><i class="fa-solid fa-arrow-left"></i></button>
+                    <button class ="next"><i class="fa-solid fa-arrow-right"></i></button>
+                    
+                </div>
+            </div>
+            <div id="myModal" class="modal">
+                <span class ="close">&times;</span>
+                <img class ="modal-content" id ="modalImage">
+                <div id="caption"></div>
+
+                <button id="modalPrev" class="modal-nav">&#10094;</button> <!-- left arrow -->
+                <button id="modalNext" class="modal-nav">&#10095;</button> <!-- right arrow -->
+            </div>
+        </div>
+       
+        <script src="js/js.js"></script>
+    </body>
+</html>
